@@ -45,11 +45,24 @@
 
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=elias729&show_icons=true&locale=en&layout=compact" alt="elias729" /></p>
+<p>
+  <img align="left."
+       src="https://github-readme-stats.vercel.app/api/top-langs?username=subarna431&show_icons=true&locale=en&layout=compact"
+       alt="subarna431" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=elias729&show_icons=true&locale=en" alt="elias729" /></p>
+<p>
+  <img align="center"
+       src="https://github-readme-stats.vercel.app/api?username=subarna431&show_icons=true&locale=en"
+       alt="subarna431" />
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=elias729&" alt="elias729" /></p>
+<p>
+  <img align="center"
+       src="https://github-readme-streak-stats.herokuapp.com/?user=subarna431"
+       alt="subarna431" />
+</p>
+
 
 ---
 
